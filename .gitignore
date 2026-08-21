@@ -1,0 +1,22 @@
+# Data (MIMIC-III is restricted-access — never commit it), but keep the explainer
+data/*
+!data/README.md
+*.csv
+
+# Model checkpoints / results (too large for git, and derived from restricted data)
+models/
+Models/
+*.pt
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

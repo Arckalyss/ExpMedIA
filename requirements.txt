@@ -1,0 +1,22 @@
+# Core dataset construction (src/build_dataset.py, src/check_environment.py)
+pandas
+numpy
+
+# Modeling (notebooks/01)
+torch
+transformers
+datasets
+accelerate
+safetensors
+scikit-learn
+scipy
+tqdm
+
+# Explainability (notebooks/02, notebooks/04)
+shap
+lime
+nltk
+
+# Cross-model / cross-method analysis and plotting (notebooks/03, notebooks/04)
+seaborn
+matplotlib
